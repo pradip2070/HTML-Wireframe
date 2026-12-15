@@ -1,3 +1,10 @@
+live host - html-wireframe-pi.vercel.app
+
+live video - https://drive.google.com/drive/u/0/my-drive
+
+
+
+
 # Personal Portfolio Website
 
 ## About The Project
