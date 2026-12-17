@@ -1,6 +1,6 @@
 live host - htmlwireframeproject-zeta.vercel.app
 
-live video - https://drive.google.com/drive/u/0/my-drive
+live video - https://drive.google.com/file/d/1GwSRrkcaK7_wJWTGMxS9jHYyte7eH3iX/view?usp=drive_link
 
 
 
